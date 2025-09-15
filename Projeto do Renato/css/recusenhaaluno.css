@@ -1,0 +1,90 @@
+.voltar{
+    background-color: gray;
+    color: white;
+    text-decoration: none;
+    padding: 1%;
+    border-radius: 5%;
+    display: block;
+   margin-left: auto;
+   margin-right: auto;
+   width: fit-content;
+   margin-top: 6%;
+}
+
+.voltar:hover{
+    background-color: darkgray;
+    transition: 0.5s;
+}
+
+.color {
+    color:rgb(9, 9, 110);
+}
+
+h1{
+    text-align: center;
+    font-family: 'Arial Black', sans-serif;
+    margin-top: 5%;
+
+}
+
+.botaorecu a{
+   margin-left: auto;
+   margin-right: auto;
+   width: fit-content;
+   text-align: center;
+   display: block;
+   margin-bottom: 2%;
+}
+
+.botao1 {
+    text-decoration: none;
+    background-color: rgb(38, 38, 239);
+    padding-left: 7%;
+    padding-right: 7%;
+    color: white;
+    padding: 1%;
+    border-radius: 5%;
+}
+.botao1:hover {
+    background-color: rgb(30, 30, 146);
+    transition: 0.5s;
+}
+
+p{
+    text-align: center;
+    font-family: 'Arial Black', sans-serif;
+    margin-top: 5%;
+}
+
+.recuperar input{
+   margin: 0 auto;    
+    text-align: left;
+    display: block;
+    border-radius: 5%;
+    border: 1% solid gray;
+    margin-bottom: 1%;
+    padding-left: 2%;
+    padding-right: 2%;
+}
+
+/* Estilo padrão para telas maiores (desktop) */
+body {
+  font-size: 18px;
+  padding: 40px;
+}
+
+/* Telas médias (tablets) */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+    padding: 20px;
+  }
+}
+
+/* Telas pequenas (celulares) */
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

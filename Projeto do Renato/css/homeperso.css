@@ -1,0 +1,143 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f4f6fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+p{
+    text-align: center;
+}
+
+/* Cabeçalho */
+.container {
+  background: #111827;
+  color: white;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.color {
+  color: #10b981; /* Verde destaque */
+}
+
+.left {
+  text-align: right;
+}
+
+.sair {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sair:hover {
+  background: #dc2626;
+}
+
+/* Seções */
+.centro {
+  text-align: center;
+  margin: 20px 0 10px 0;
+}
+
+.centralizar {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Botões */
+.botao,
+.botao2,
+.botao3,
+.botao4,
+.botao5 {
+  display: inline-block;
+  margin: 10px;
+  padding: 14px 20px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  transition: 0.3s;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Diferenciar cores */
+.botao {
+  background: #10b981;
+}
+.botao:hover {
+  background: #059669;
+  transform: translateY(-2px);
+}
+
+.botao2 {
+  background: #3b82f6;
+}
+.botao2:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+.botao3 {
+  background: #f59e0b;
+}
+.botao3:hover {
+  background: #d97706;
+  transform: translateY(-2px);
+}
+
+.botao4 {
+  background: #8b5cf6;
+}
+.botao4:hover {
+  background: #7c3aed;
+  transform: translateY(-2px);
+}
+
+.botao5 {
+  background: #ec4899;
+}
+.botao5:hover {
+  background: #db2777;
+  transform: translateY(-2px);
+}
+
+/* Layout das divs de botões */
+.botoes {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .left {
+    margin-top: 10px;
+  }
+
+  .botoes {
+    flex-direction: column;
+    align-items: center;
+  }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOME Aluno</title>
+  <link rel="stylesheet" href="css/homealuno.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>🎯 Painel do Aluno</h1>
+    <p>Bem-vindo, <span id="nomeAluno">Aluno</span>!</p>
+  </header>
+
+  <main>
+    <!-- Área de Treinos -->
+    <section class="secao-treinos">
+      <h2>📚 Seus Treinos</h2>
+      <div class="container">
+        <div class="card">
+          <h3>Treino Peito e Tríceps</h3>
+          <p>Supino, Inclinado, Tríceps Corda...</p>
+          <a href="bibliotreinos.html" class="btn">Ver Detalhes</a>
+        </div>
+
+        <div class="card">
+          <h3>Treino Pernas</h3>
+          <p>Agachamento, Leg Press, Cadeira Extensora...</p>
+          <a href="bibliotreinos.html" class="btn">Ver Detalhes</a>
+        </div>
+
+        <div class="card">
+          <h3>Treino Funcional</h3>
+          <p>Burpee, Corrida Estacionária, Prancha...</p>
+          <a href="bibliotreinos.html" class="btn">Ver Detalhes</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Área de Mensalidade -->
+    <section class="secao-mensalidade">
+      <h2>💳 Mensalidade</h2>
+      <div class="mensalidade-card">
+        <p><strong>Status:</strong> <span id="statusMensalidade">Pendente</span></p>
+        <p><strong>Valor:</strong> R$ 120,00</p>
+        <button id="btnPagar" class="btn pagar">Pagar Agora</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>CoachControl © 2025</p>
+  </footer>
+
+  <script src="js/homeluno.js"></script>
+</body>
+</html>
